@@ -10,7 +10,7 @@ const products = [
     description: 'High-quality wireless headphones with noise cancellation and 30-hour battery life.',
     price: 79.99,
     category: 'Electronics',
-    imageUrl: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80',
     stock: 50,
     rating: 4.5
   },
@@ -19,7 +19,7 @@ const products = [
     description: 'Durable USB-C cable for fast charging and data transfer.',
     price: 12.99,
     category: 'Electronics',
-    imageUrl: 'https://images.unsplash.com/photo-1625948515291-33613d3d63b1?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1609042231571-f5b86df09e9b?w=500&q=80',
     stock: 100,
     rating: 4.2
   },
@@ -28,7 +28,7 @@ const products = [
     description: 'RGB mechanical keyboard with customizable switches and premium build.',
     price: 129.99,
     category: 'Gaming',
-    imageUrl: 'https://images.unsplash.com/photo-1587829191301-71ec6347fdb9?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1587829191301-71ec6347fdb9?w=500&q=80',
     stock: 30,
     rating: 4.7
   },
@@ -37,7 +37,7 @@ const products = [
     description: 'Adjustable aluminum laptop stand for ergonomic workspace setup.',
     price: 39.99,
     category: 'Office',
-    imageUrl: 'https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&q=80',
     stock: 40,
     rating: 4.3
   },
@@ -46,7 +46,7 @@ const products = [
     description: 'Precision wireless mouse with ergonomic design and long battery life.',
     price: 49.99,
     category: 'Electronics',
-    imageUrl: 'https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1527814050087-3793815479db?w=500&q=80',
     stock: 60,
     rating: 4.4
   },
@@ -55,7 +55,7 @@ const products = [
     description: 'Auto-dimming monitor light bar for reduced eye strain.',
     price: 89.99,
     category: 'Office',
-    imageUrl: 'https://images.unsplash.com/photo-1565182999555-2894f3fa205d?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1565182999555-2894f3fa205d?w=500&q=80',
     stock: 25,
     rating: 4.6
   },
@@ -64,7 +64,7 @@ const products = [
     description: 'Fast external solid-state drive with USB 3.1 connectivity.',
     price: 119.99,
     category: 'Storage',
-    imageUrl: 'https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=500&q=80',
     stock: 35,
     rating: 4.5
   },
@@ -73,7 +73,7 @@ const products = [
     description: '4K ultra HD webcam with auto-focus and built-in microphone.',
     price: 99.99,
     category: 'Electronics',
-    imageUrl: 'https://images.unsplash.com/photo-1618789225946-c3e7c2514f45?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500&q=80',
     stock: 20,
     rating: 4.4
   },
@@ -82,7 +82,7 @@ const products = [
     description: 'Multi-compartment desk organizer for cables and office supplies.',
     price: 24.99,
     category: 'Office',
-    imageUrl: 'https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=500&q=80',
     stock: 70,
     rating: 4.2
   },
@@ -91,7 +91,7 @@ const products = [
     description: 'Multi-port USB hub with fast charging and data transfer.',
     price: 34.99,
     category: 'Electronics',
-    imageUrl: 'https://images.unsplash.com/photo-1625948515291-33613d3d63b1?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1625948515291-33613d3d63b1?w=500&q=80',
     stock: 55,
     rating: 4.3
   },
@@ -100,7 +100,7 @@ const products = [
     description: 'Large extended gaming mouse pad with non-slip base.',
     price: 19.99,
     category: 'Gaming',
-    imageUrl: 'https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1527814050087-3793815479db?w=500&q=80',
     stock: 80,
     rating: 4.1
   },
@@ -109,7 +109,7 @@ const products = [
     description: '20000mAh power bank with fast charging for all devices.',
     price: 29.99,
     category: 'Electronics',
-    imageUrl: 'https://images.unsplash.com/photo-1609042231571-f5b86df09e9b?w=400&h=400&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1609042231571-f5b86df09e9b?w=500&q=80',
     stock: 90,
     rating: 4.5
   }
