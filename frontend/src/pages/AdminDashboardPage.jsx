@@ -29,7 +29,16 @@ export default function AdminDashboardPage() {
         ]);
 
         setSummary(summaryResponse.data);
-        setProducts(productsResponse.data);
+        const prodData = productsResponse.data;
+        if (Array.isArray(prodData)) {
+          setProducts(prodData);
+        } else if (prodData && Array.isArray(prodData.products)) {
+          setProducts(prodData.products);
+        } else {
+          console.warn('Unexpected /api/products response shape:', prodData);
+          setProducts([]);
+        }
+
         setOrders(summaryResponse.data.recentOrders || []);
         setError(null);
       } catch (err) {

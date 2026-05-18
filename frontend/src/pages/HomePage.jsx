@@ -23,7 +23,16 @@ export default function HomePage() {
         if (params.toString()) url += '?' + params.toString();
 
         const response = await axios.get(url);
-        setProducts(response.data);
+        const data = response.data;
+        // Ensure we only set an array for products to avoid runtime errors
+        if (Array.isArray(data)) {
+          setProducts(data);
+        } else if (data && Array.isArray(data.products)) {
+          setProducts(data.products);
+        } else {
+          console.warn('Unexpected /api/products response shape:', data);
+          setProducts([]);
+        }
         setError(null);
       } catch (err) {
         setError('Failed to fetch products');
